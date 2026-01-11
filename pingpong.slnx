@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="pingpong/pingpong.vcxproj" Id="f85af51c-033f-412b-98dc-b5aa9b62d10d" />
+</Solution>
